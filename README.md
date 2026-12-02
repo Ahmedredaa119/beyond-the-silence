@@ -17,7 +17,7 @@ npm run build    # production build in /dist
 ## Project structure
 
 ```
-public/images/            logo + your photos (team/ahmed-reda.png)
+public/images/            logo + your photos (team/ahmed-reda-profile.jpg)
 src/
   App.jsx                 page layout & shared state
   components/             Navbar, Footer, Starfield, Loader, CraftViewer, CraftModal, Icon, Logo
@@ -29,7 +29,7 @@ src/
 
 ## Personalise
 
-- Photo: put a square image at `public/images/team/ahmed-reda.png` (initials show until then).
+- Photo: put a square image at `public/images/team/ahmed-reda-profile.jpg` (initials show until then).
 - Links: edit `TEAM[0].links` in `src/data/content.js`.
 - Real spacecraft photos (optional): add `image: '/images/spacecraft/xxx.jpg'` to an entry in `src/data/spacecraft.js`.
 
