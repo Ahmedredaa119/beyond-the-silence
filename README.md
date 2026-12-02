@@ -2,6 +2,10 @@
 
 An interactive, responsive educational website (React + Three.js) about the spacecraft NASA sent into space — and what happened to them. Built for the NASA Space Apps Challenge by **Ahmed Reda**.
 
+🌐 **Live demo:** https://beyond-the-silence.vercel.app
+
+**Tech:** React 18 · Three.js · Vite · CSS (no UI frameworks) · fully responsive
+
 ## Run it
 
 ```bash
