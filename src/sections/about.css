@@ -92,4 +92,3 @@
 
 .team-card__email { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; color: var(--text-2); font-size: 0.9rem; transition: color 0.3s; }
 .team-card__email:hover { color: var(--cyan); }
-.icon-btn--wa:hover { color: #25d366; border-color: #25d366; box-shadow: 0 0 0 1px rgba(37, 211, 102, 0.5), 0 0 20px rgba(37, 211, 102, 0.4); }
