@@ -293,8 +293,8 @@ export const TEAM = [
     name: 'Ahmed Reda',
     role: 'Front-End Developer (React.js) & UI/UX Designer',
     tagline: 'Building Modern, Responsive & User-Centered Web Applications.',
-    // Put your photo at public/images/team/ahmed-reda.jpg (square, ~600×600).
-    photo: '/images/team/ahmed-reda.jpg',
+    // Your photo: public/images/team/ahmed-reda.png (square, ~600×600).
+    photo: '/images/team/ahmed-reda.png',
     links: {
       github: 'https://github.com/Ahmedredaa119',
       linkedin: 'https://www.linkedin.com/in/ahmed-reda187/',
